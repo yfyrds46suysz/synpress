@@ -1,5 +1,5 @@
 {
-  "name": "greetings-esm",
+  "name": "example-greetings-esm",
   "type": "module",
   "scripts": {
     "run": "tsx src/example.ts"
