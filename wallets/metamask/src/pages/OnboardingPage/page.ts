@@ -1,10 +1,12 @@
 import type { Page } from '@playwright/test'
 import { importWallet } from './actions'
-import * as Selectors from './selectors'
+import Selectors from './selectors'
 
 export class OnboardingPage {
-  readonly page: Page
+  static readonly selectors = Selectors
   readonly selectors = Selectors
+
+  readonly page: Page
 
   constructor(page: Page) {
     this.page = page
