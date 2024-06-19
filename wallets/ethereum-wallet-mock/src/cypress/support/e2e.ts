@@ -13,9 +13,12 @@
 // https://on.cypress.io/configuration
 // ***********************************************************
 
+import mockEthereum from './mockEthereum'
 // Import commands.js using ES2015 syntax:
-import './commands'
-import './mockEthereum'
+import synpressCommands from './synpressCommands'
+
+synpressCommands()
+mockEthereum()
 
 Cypress.on('uncaught:exception', () => {
   // failing the test
