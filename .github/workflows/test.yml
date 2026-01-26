@@ -16,7 +16,7 @@ jobs:
     name: Run unit tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # pin@v4.2.2
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # pin@v6.0.2
 
       - name: Setup Node & Install dependencies
         uses: ./.github/actions/setup
@@ -31,7 +31,7 @@ jobs:
     name: Run E2E tests - Wallet mock & Metamask (headful)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # pin@v4.2.2
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # pin@v6.0.2
 
       - name: Setup Node & Install dependencies
         uses: ./.github/actions/setup
@@ -82,7 +82,7 @@ jobs:
     name: Run E2E tests - Phantom (headful)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # pin@v4.2.2
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # pin@v6.0.2
 
       - name: Setup Node & Install dependencies
         uses: ./.github/actions/setup
